@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin:0%;
+        }
+        .navebar{
+            padding: 20px;
+            display: flex;
+            background-color:#243A86;
+            justify-content: space-around;
+        }
+        .text{
+            color: white;
+            font: 900 2rem /1.4 arial,serif;
+        }
+        .sub_text{
+            padding: 15px;
+            color: white;
+            font: 900 1rem /1.4 arial,serif;
+        }
+        a{
+            text-decoration: none;
+            color: wheat;  
+        }
+        .hed{
+            height: 400px;
+            text-align: center;
+            background-color:#DEE9FD;
+            padding: 70px;
+            align-items: center;
+            font:italic 900 2rem /1.9 sans,serif ;
+            color: #243A86;
+        }
+        .sub_hed{
+            border-radius: 13px;
+            background-color: blue;
+            padding: 15PX;
+           color: white;
+        }
+        .Top{
+            text-align: center;
+            font-style: italic;
+        }
+        .tables{
+            display: grid;
+            margin: 20px;
+            
+            grid-template-columns:repeat(4,1fr);
+            gap: 30px;
+        }
+        .table{
+            display: grid;
+            margin: 20px;
+            grid-template-columns:repeat(2,1fr);
+            gap: 30px;
+        }
+        .sub_tables{
+            width: 300px;
+            border: 2px solid rgb(5, 124, 139);
+            background-color: #DEE9FD;
+            text-align:center;
+            gap: 20px;
+            border-radius: 10px;
+        }
+        .data{
+            width: 500px;
+            font-size: larger;
+            color:#243A86;
+        }
+        .sub_data{
+            padding: 10px;
+            text-align: center;
+            width: 120px;
+            color: white;
+            background-color:#243A86;
+            border-radius: 5px;
+        }
+        .f_data{
+            margin: 20px;
+            display:flex;
+            justify-items: center;
+        }
+        input{
+            padding: 15px;
+            width: 400px;
+        }
+        .contact{
+            justify-items: center;
+            text-align: center;
+            color: blue;
+        }
+        .send{
+            background-color: #243A86;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            width: 400px;
+            
+        }
+        .footer{
+            background-color:#20293A;
+            text-align: center;
+            padding: 20px;
+            color: white;
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navebar">
+        <nav class="text">
+        <span>FIIT</span>
+        </nav>
+        <nav class="sub_text">
+            <a href="#Home">Home</a>
+            <a href="#Courses">Courses</a>
+            <a href="#About">About</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+        </div>
+    </header>
+  <div class="hed" id="Home">
+    <h1>Build Your IT Career</h1>
+    <p style="color: black;">Learn industry-ready skill with practical training and professional guidance.</p>
+    <a href="#course" class="sub_hed">Explore Courses</a>
+  </div>
+  <div class="Top" id="Courses">
+    <h1 id="course">Our Course</h1>
+    <p>Choose the right course to develop your technical skills.</p>
+  </div>
+  <div class="tables">
+    <div class="sub_tables">
+    <h3>Full stack Development</h3>
+    <p>Learn HTML,CSS,JavaScript,React,Python and database</p>
+    </div>
+    <div class="sub_tables">
+        <h3>Data Analytics</h3>
+        <p>Learn Excel, SQL and Power BI for data analysis.</p>
+    </div>
+    <div class="sub_tables">
+        <h3>Python Programming</h3>
+        <p>Learn Python programming from basics to advanced concepts.</p>
+    </div>
+    <div class="sub_tables">
+        <h3>Java Full Stack</h3>
+        <p>Learn Java, Spring Boot, frontend and database technologies.</p>
+    </div>
+    <div class="sub_tables">
+        <h3>Advanced Excel</h3>
+        <p>Learn formulas, Pivot Tables, Power Query and dashboards.</p>
+    </div>
+    <div class="sub_tables">
+        <h3>Power BI</h3>
+        <p>Create interactive dashboards and business reports.</p>
+    </div>
+    <div class="sub_tables">
+        <h3>Tally Prime</h3>
+        <p>Learn accounting concepts and practical Tally operations.</p>
+    </div>
+    <div class="sub_tables">
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS and JavaScript to build modern websites.</p>
+    </div>
+  </div><br><br>
+<div class="f_data" id="About">  
+  <div class="data">
+    <h2>Why Choose Us?</h2>
+    <p style="color: black;">We provide practical and career-focused training designed to help students develop industry-ready skills.</p>
+    <p style="color: black;">Our training focuses on concepts, hands-on practice, projects and interview preparation.</p>
+    <a href="#contact"class="sub_data">contact us</a>
+  </div>
+<div class="table">
+  <div class="sub_tables">
+    <h3>Practical Training</h3>
+    <p>Hands-on learning</p>
+  </div>
+  <div class="sub_tables">
+    <h3>Projects</h3>
+    <p>Real-world projects</p>
+  </div>
+  <div class="sub_tables">
+    <h3>Expert Trainers</h3>
+    <p>Professional guidance</p>
+  </div>
+  <div class="sub_tables">
+    <h3>Placement Support</h3>
+    <p>Career assistance</p>
+  </div>
+</div> 
+</div> 
+<div class="contact" id="Contact">
+    <h1 style="color: #243A86;" id="contact">Contact Us</h1>
+    <p style="color: rgb(82, 78, 78);">Get in touch with us for course details.</p>
+    <form action="" class="form">
+        <input type="text" placeholder="Enter your name "><br><br>
+        <input type="text" placeholder="Enter your email"><br><br>
+        <input type="text" placeholder="Enter your phone number"><br><br>
+        <input type="text" placeholder="Enter your message"><br><br>
+    </form>
+    <p class="send">Send Message</p>
+</div>
+<footer class="footer">
+   <p> &copy;2026 FIIT Training Institute. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
